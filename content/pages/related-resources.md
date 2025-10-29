@@ -1,8 +1,6 @@
 ---
 content_type: page
 description: This section contains links to Web sites related to topics in the class.
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 ocw_type: CourseSection
 title: Related Resources
@@ -11,14 +9,14 @@ uid: d491a377-381d-f39e-e562-1fcec1ae2519
 
 The following are a series of links to Web sites related to topics in the class.
 
-[Interactive Cinema Weblog](http://cinema.usc.edu/programs/interactive/)
+{{% resource_link "0462e793-973b-4f4a-8c2b-a9cae35b77c5" "Interactive Cinema Weblog" %}}
 
-[Digital Dialogs](http://digitaldialogues.blogs.com/)
+{{% resource_link "f4f28e3d-6312-4a39-b4e9-8b76ced237c4" "Digital Dialogs" %}}
 
-[Roballet](http://web.mit.edu/newsoffice/2003/mediadance.html)
+{{% resource_link "c7ec9d4c-22ea-4d4b-be2c-68bc6f53df9a" "Roballet" %}}
 
-[Jerome B. Wiesner](http://ic.media.mit.edu/projects/JBW)
+{{% resource_link "5d38b440-6d25-47c6-a07b-7f95c2813ffa" "Jerome B. Wiesner" %}}
 
-[Openmind Commonsense](https://www.media.mit.edu/projects/open-mind-common-sense/overview/)
+{{% resource_link "6c22cb89-f55f-4b57-a528-88578a75469c" "Openmind Commonsense" %}}
 
-[Bruce Holland](http://www.shortshortshort.com/)
+{{% resource_link "42fa5f2c-9cb6-42e2-8769-4aa718143a3a" "Bruce Holland" %}}

@@ -1,8 +1,6 @@
 ---
 content_type: page
 description: This section provides examples of student work from the course.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 ocw_type: CourseSection
@@ -22,7 +20,7 @@ Marianathi Liapi ({{% resource_link 4c5097d2-5827-0c1e-3662-fcaa6be5e950 "PDF" %
 Assignment 2
 ------------
 
-Nicholas Senske, Marianathi Liapi, Panagiotis Chatzitsakyris ([MP4 - 5MB](https://archive.org/download/MITMAS.845S04/ocw-mas.845-2SLC-220k.mp4))
+Nicholas Senske, Marianathi Liapi, Panagiotis Chatzitsakyris ({{% resource_link "a1a3b214-a888-4697-b440-c7957bf6709c" "MP4 - 5MB" %}})
 
 Assignment 3
 ------------
@@ -33,5 +31,5 @@ Dan Gertsacov ({{% resource_link dca0e997-fd5e-4713-9672-cd2b845e80c1 "PDF" %}})
 Assignment 4
 ------------
 
-Carrie Bodle ([MP4 - 4MB](https://archive.org/download/MITMAS.845S04/ocw-mas.845-student-video-project-220k.mp4))  
-Jonathan Amory ([SWF](http://www.archive.org/download/MITMAS.845S04/4amory.swf))
+Carrie Bodle ({{% resource_link "c567cb9c-6727-4723-b4f8-c86703379328" "MP4 - 4MB" %}})  
+Jonathan Amory ({{% resource_link "d2b8ca2c-7802-4958-95f7-cb0a8ce5bdf2" "SWF" %}})
